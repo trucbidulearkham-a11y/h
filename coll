@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Collectivité</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #004080;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #0070c0;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        main {
+            padding: 20px;
+        }
+        footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .card {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bienvenue sur le site de ma collectivité</h1>
+    </header>
+    <nav>
+        <a href="#actualites">Actualités</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <main>
+        <section id="actualites" class="card">
+            <h2>Actualités</h2>
+            <p>Retrouvez ici toutes les informations et événements de la collectivité.</p>
+        </section>
+        <section id="services" class="card">
+            <h2>Services aux citoyens</h2>
+            <ul>
+                <li>Inscriptions en ligne</li>
+                <li>Signalement de problèmes</li>
+                <li>Documents administratifs</li>
+            </ul>
+        </section>
+        <section id="contact" class="card">
+            <h2>Contact</h2>
+            <p>Email : contact@collectivite.fr</p>
+            <p>Téléphone : 01 23 45 67 89</p>
+        </section>
+    </main>
+    <footer>
+        &copy; 2026 Ma Collectivité
+    </footer>
+</body>
+</html>
